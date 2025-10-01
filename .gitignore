@@ -1,0 +1,48 @@
+# Large output directories
+outputs/
+OUTPUT_DIR/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Log files
+*.log
+nohup.out
+
+# Model checkpoints (too large for git)
+*.pt
+*.pth
+*.ckpt
+
+# Specific checkpoint directories
+outputs/*/checkpoints/
+OUTPUT_DIR/*/checkpoints/
+
+# Temporary files
+.DS_Store
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.venv/
+venv/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Large data files
+*.h5
+*.hdf5
+*.npy
+*.npz
